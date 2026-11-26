@@ -1,2 +1,16 @@
 # AI-Career-Intelligence
 An AI- powered platform for resume analysis, job matching , skill gap detection and personalized career recommendations. 
+
+## Development Progress
+
+### Day 1 - Project Setup
+
+- Created GitHub repository.
+- Configured VS Code and Git.
+- Created initial project folder structure.
+- Started development of the Resume Parser module.
+
+### Upcoming Work
+- Implement PDF resume extraction.
+- Build resume text preprocessing.
+- Develop skill extraction functionality.
