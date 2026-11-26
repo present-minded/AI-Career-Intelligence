@@ -14,3 +14,5 @@ An AI- powered platform for resume analysis, job matching , skill gap detection 
 - Implement PDF resume extraction.
 - Build resume text preprocessing.
 - Develop skill extraction functionality.
+
+- Completed initial GitHub and VS Code setup.
