@@ -5,19 +5,25 @@ An AI- powered platform for resume analysis, job matching , skill gap detection 
 
 !!! Day 1 - Project Setup
 
-- Created GitHub repository.
-- Configured VS Code and Git.
-- Created initial project folder structure.
-- Started development of the Resume Parser module.
+> Created GitHub repository.
+> Configured VS Code and Git.
+> Created initial project folder structure.
+> Started development of the Resume Parser module.
 
-!!! Upcoming Work
-- Implement PDF resume extraction.
-- Build resume text preprocessing.
-- Develop skill extraction functionality.
+!! Upcoming Work
+> Implement PDF resume extraction.
+> Build resume text preprocessing.
+> Develop skill extraction functionality.
 
-- Completed initial GitHub and VS Code setup.
+> Completed initial GitHub and VS Code setup.
 
-!! Day 2 – Resume Skill Extraction
-- Added skill extraction function.
-- Identifies Python, C++, Java, Machine Learning, Data Science and SQL.
-- Tested successfully using Python.
+!!! Day 2 – Resume Skill Extraction
+> Added skill extraction function.
+> Identifies Python, C++, Java, Machine Learning, Data Science and SQL.
+> Tested successfully using Python.
+
+!!! Day 3 – Resume Skill Matching
+> Added resume and job skill comparison.
+> Identifies matched and missing skills.
+> Calculates job skill match percentage.
+> Tested successfully using Python.
