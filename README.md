@@ -27,3 +27,9 @@ An AI- powered platform for resume analysis, job matching , skill gap detection 
 > Identifies matched and missing skills.
 > Calculates job skill match percentage.
 > Tested successfully using Python.
+
+!!! Day 4 – Skill Gap Analysis
+> Added skill gap analysis function.
+> Identifies skills missing from a candidate's resume.
+> Compares candidate skills with job requirements.
+> Tested successfully using Python.
