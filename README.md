@@ -39,3 +39,10 @@ An AI- powered platform for resume analysis, job matching , skill gap detection 
 > Recommends suitable career roles based on candidate skills.
 > Supports Machine Learning Engineer, Data Scientist, Data Analyst and Software Developer roles.
 > Tested successfully using Python.
+
+!!! Day 6 – Career Potential Discovery
+> Added a career potential discovery module.
+> Evaluates problem-solving, programming logic and analytical thinking scores.
+> Calculates an overall potential score.
+> Classifies candidates into potential levels.
+> Tested successfully using Python.
