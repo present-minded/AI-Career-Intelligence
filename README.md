@@ -33,3 +33,9 @@ An AI- powered platform for resume analysis, job matching , skill gap detection 
 > Identifies skills missing from a candidate's resume.
 > Compares candidate skills with job requirements.
 > Tested successfully using Python.
+
+!!! Day 5 – Career Role Recommendation
+> Added career recommendation functionality.
+> Recommends suitable career roles based on candidate skills.
+> Supports Machine Learning Engineer, Data Scientist, Data Analyst and Software Developer roles.
+> Tested successfully using Python.
