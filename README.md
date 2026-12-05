@@ -46,3 +46,10 @@ An AI- powered platform for resume analysis, job matching , skill gap detection 
 > Calculates an overall potential score.
 > Classifies candidates into potential levels.
 > Tested successfully using Python.
+
+!!! Day 7 – Career Path Simulator
+> Added a career path simulation module.
+> Compares current skills with target career requirements.
+> Identifies existing and missing skills.
+> Supports AI Engineer, Data Scientist and Data Analyst career paths.
+> Tested successfully using Python.
