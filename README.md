@@ -53,3 +53,11 @@ An AI- powered platform for resume analysis, job matching , skill gap detection 
 > Identifies existing and missing skills.
 > Supports AI Engineer, Data Scientist and Data Analyst career paths.
 > Tested successfully using Python.
+
+!!! Day 8 – Skill Authenticity and Assessment
+> Added a skill assessment system.
+> Calculates individual skill performance levels.
+> Calculates the overall skill score.
+> Identifies skills that need improvement.
+> Displays the candidate's overall result.
+> Tested successfully using Python.
