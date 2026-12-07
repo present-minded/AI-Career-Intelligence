@@ -1,63 +1,70 @@
-!! AI-Career-Intelligence
+# AI-Career-Intelligence
 An AI- powered platform for resume analysis, job matching , skill gap detection and personalized career recommendations. 
 
-!! Development Progress
+# Development Progress
 
-!!! Day 1 - Project Setup
+## Day 1 - Project Setup
 
 > Created GitHub repository.
 > Configured VS Code and Git.
 > Created initial project folder structure.
 > Started development of the Resume Parser module.
 
-!! Upcoming Work
+# Upcoming Work
 > Implement PDF resume extraction.
 > Build resume text preprocessing.
 > Develop skill extraction functionality.
 
 > Completed initial GitHub and VS Code setup.
 
-!!! Day 2 – Resume Skill Extraction
+## Day 2 – Resume Skill Extraction
 > Added skill extraction function.
 > Identifies Python, C++, Java, Machine Learning, Data Science and SQL.
 > Tested successfully using Python.
 
-!!! Day 3 – Resume Skill Matching
+## Day 3 – Resume Skill Matching
 > Added resume and job skill comparison.
 > Identifies matched and missing skills.
 > Calculates job skill match percentage.
 > Tested successfully using Python.
 
-!!! Day 4 – Skill Gap Analysis
+## Day 4 – Skill Gap Analysis
 > Added skill gap analysis function.
 > Identifies skills missing from a candidate's resume.
 > Compares candidate skills with job requirements.
 > Tested successfully using Python.
 
-!!! Day 5 – Career Role Recommendation
+## Day 5 – Career Role Recommendation
 > Added career recommendation functionality.
 > Recommends suitable career roles based on candidate skills.
 > Supports Machine Learning Engineer, Data Scientist, Data Analyst and Software Developer roles.
 > Tested successfully using Python.
 
-!!! Day 6 – Career Potential Discovery
+## Day 6 – Career Potential Discovery
 > Added a career potential discovery module.
 > Evaluates problem-solving, programming logic and analytical thinking scores.
 > Calculates an overall potential score.
 > Classifies candidates into potential levels.
 > Tested successfully using Python.
 
-!!! Day 7 – Career Path Simulator
+## Day 7 – Career Path Simulator
 > Added a career path simulation module.
 > Compares current skills with target career requirements.
 > Identifies existing and missing skills.
 > Supports AI Engineer, Data Scientist and Data Analyst career paths.
 > Tested successfully using Python.
 
-!!! Day 8 – Skill Authenticity and Assessment
+## Day 8 – Skill Authenticity and Assessment
 > Added a skill assessment system.
 > Calculates individual skill performance levels.
 > Calculates the overall skill score.
 > Identifies skills that need improvement.
 > Displays the candidate's overall result.
+> Tested successfully using Python.
+
+## Day 9 – Personalized Skill Improvement Planner
+> Added a personalized learning plan generator.
+> Identifies weak skills from assessment scores.
+> Suggests learning activities for different skills.
+> Generates an improvement report.
 > Tested successfully using Python.
