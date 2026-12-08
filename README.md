@@ -68,3 +68,12 @@ An AI- powered platform for resume analysis, job matching , skill gap detection 
 > Suggests learning activities for different skills.
 > Generates an improvement report.
 > Tested successfully using Python.
+
+##  Day 10 – Placement Readiness Analyzer
+> Added a placement readiness analysis system.
+> Calculates the candidate's overall readiness score.
+> Identifies weak skills.
+> Displays placement preparation status.
+> Provides suggestions for improvement.
+> Tested successfully using Python.
+
