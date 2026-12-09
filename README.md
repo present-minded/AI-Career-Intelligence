@@ -77,3 +77,13 @@ An AI- powered platform for resume analysis, job matching , skill gap detection 
 > Provides suggestions for improvement.
 > Tested successfully using Python.
 
+## Day 11 – Placement Dataset Preparation
+
+> Created a placement dataset using CSV format.
+> Added candidate programming skill scores.
+> Included project and internship details.
+> Added placement status for each candidate.
+> Created a Python program to load dataset records.
+> Tested dataset loading successfully.
+
+

@@ -1,0 +1,16 @@
+candidate_id,python_score,ml_score,dsa_score,sql_score,projects,internship,placement_status
+1,85,80,75,80,3,1,Placed
+2,45,50,40,55,1,0,Not Placed
+3,75,70,80,65,2,1,Placed
+4,40,45,35,50,0,0,Not Placed
+5,90,85,88,80,4,1,Placed
+6,55,60,45,50,1,0,Not Placed
+7,80,75,82,78,3,1,Placed
+8,60,55,50,60,1,0,Not Placed
+9,88,90,85,85,4,1,Placed
+10,50,45,55,40,0,0,Not Placed
+11,78,82,70,75,2,1,Placed
+12,65,60,55,65,2,0,Not Placed
+13,92,88,90,85,5,1,Placed
+14,42,48,38,45,0,0,Not Placed
+15,82,78,85,80,3,1,Placed
