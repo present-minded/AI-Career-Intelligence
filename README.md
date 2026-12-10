@@ -86,4 +86,14 @@ An AI- powered platform for resume analysis, job matching , skill gap detection 
 > Created a Python program to load dataset records.
 > Tested dataset loading successfully.
 
+## Day 12 – Placement Dataset Analysis
+
+> Used Pandas to load and analyze placement data.
+> Checked dataset information and missing values.
+> Used NumPy to calculate average skill scores.
+> Counted placed and not placed candidates.
+> Compared skill scores based on placement status.
+> Tested successfully using Python.
+
+
 
