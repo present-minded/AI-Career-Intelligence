@@ -95,5 +95,13 @@ An AI- powered platform for resume analysis, job matching , skill gap detection 
 > Compared skill scores based on placement status.
 > Tested successfully using Python.
 
+## Day 13 – First Machine Learning Model
+
+> Created the first placement prediction model.
+> Used Logistic Regression for classification.
+> Trained the model using placement dataset.
+> Tested the model on unseen candidate records.
+> Predicted placement status for a new candidate.
+> Tested successfully using Google Colab.
 
 
