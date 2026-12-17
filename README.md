@@ -104,4 +104,13 @@ An AI- powered platform for resume analysis, job matching , skill gap detection 
 > Predicted placement status for a new candidate.
 > Tested successfully using Google Colab.
 
+## Day 20 – Model Evaluation and Confusion Matrix
+
+> Added model evaluation functionality.
+> Calculated model accuracy.
+> Generated a confusion matrix.
+> Evaluated precision, recall and F1-score.
+> Compared actual and predicted placement results.
+> Tested successfully using Google Colab.
+
 
