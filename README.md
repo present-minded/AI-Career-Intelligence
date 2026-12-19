@@ -113,4 +113,12 @@ An AI- powered platform for resume analysis, job matching , skill gap detection 
 > Compared actual and predicted placement results.
 > Tested successfully using Google Colab.
 
+## Day 22 – Multiple Candidate Placement Prediction
+
+> Added multiple candidate prediction functionality.
+> Predicted placement status for multiple candidates.
+> Calculated placement probabilities using Logistic Regression.
+> Generated candidate-wise prediction reports.
+> Tested successfully using Google Colab.
+
 
