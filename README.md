@@ -104,7 +104,7 @@ An AI- powered platform for resume analysis, job matching , skill gap detection 
 > Predicted placement status for a new candidate.
 > Tested successfully using Google Colab.
 
-## Day 20 – Model Evaluation and Confusion Matrix
+## Day 14 – Model Evaluation and Confusion Matrix
 
 > Added model evaluation functionality.
 > Calculated model accuracy.
@@ -113,12 +113,20 @@ An AI- powered platform for resume analysis, job matching , skill gap detection 
 > Compared actual and predicted placement results.
 > Tested successfully using Google Colab.
 
-## Day 22 – Multiple Candidate Placement Prediction
+## Day 15 – Multiple Candidate Placement Prediction
 
 > Added multiple candidate prediction functionality.
 > Predicted placement status for multiple candidates.
 > Calculated placement probabilities using Logistic Regression.
 > Generated candidate-wise prediction reports.
+> Tested successfully using Google Colab.
+
+## Day 16 – Placement Improvement Advisor
+
+> Added placement improvement advisor.
+> Identified weak technical skills.
+> Suggested skill and project improvements.
+> Compared placement probabilities before and after improvement.
 > Tested successfully using Google Colab.
 
 
