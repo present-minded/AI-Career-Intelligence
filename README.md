@@ -129,4 +129,12 @@ An AI- powered platform for resume analysis, job matching , skill gap detection 
 > Compared placement probabilities before and after improvement.
 > Tested successfully using Google Colab.
 
+## Day 17 – Placement Scenario Simulator
+
+> Added multiple placement preparation scenarios.
+> Compared predicted placement probabilities.
+> Analyzed the impact of skills, projects and internships.
+> Identified the best predicted scenario.
+> Tested successfully using Google Colab.
+
 
