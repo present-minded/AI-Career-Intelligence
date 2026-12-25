@@ -137,4 +137,12 @@ An AI- powered platform for resume analysis, job matching , skill gap detection 
 > Identified the best predicted scenario.
 > Tested successfully using Google Colab.
 
+## Day 18 – Career Intelligence System Integration
+
+> Combined skill analysis and career recommendation.
+> Integrated ML-based placement prediction.
+> Added personalized improvement suggestions.
+> Generated a combined career intelligence report.
+> Tested successfully using Google Colab.
+
 
